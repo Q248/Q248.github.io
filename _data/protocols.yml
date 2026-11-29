@@ -12,3 +12,8 @@
   description: H&E staining of paraffin sections
   page: /protocols/he-staining/
   pdf: /assets/pdf/protocols/he-staining.pdf
+
+- title: Immunofluorescence Staining of Cryosections
+  description: Immunofluorescence on frozen tissue sections, with antigen retrieval
+  page: /protocols/cryosection-staining/
+  pdf: /assets/pdf/protocols/cryosection-staining.pdf

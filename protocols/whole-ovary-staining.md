@@ -12,7 +12,7 @@ description: Adapted from the Ce3D clearing method (Li et al., 2019).
 | Item | Supplier | Catalog no. |
 | --- | --- | --- |
 | Phosphate-buffered saline (PBS) | Thermo Fisher | 10010-023 |
-| Paraformaldehyde (PFA) | Ted Pella | 18505 |
+| Paraformaldehyde (PFA), 16%, methanol-free | Ted Pella | 18505 |
 | Triton X-100 | MilliporeSigma | X100-500ML |
 | 1-Thioglycerol | MilliporeSigma | M1753 |
 | Bovine serum albumin (BSA) | MilliporeSigma | A9647-50G |
@@ -26,7 +26,7 @@ description: Adapted from the Ce3D clearing method (Li et al., 2019).
 
 | Solution | Composition |
 | --- | --- |
-| Fixative | 4% PFA in PBS |
+| Fixative buffer | 4% PFA in PBS |
 | Washing buffer | 0.3% Triton X-100 and 0.5% 1-thioglycerol in PBS |
 | Blocking buffer | 0.3% Triton X-100, 1% BSA and 1% NDS in PBS |
 | Dilution buffer | 0.3% Triton X-100 and 1% BSA in PBS |
@@ -37,21 +37,22 @@ description: Adapted from the Ce3D clearing method (Li et al., 2019).
 *All incubations are performed with gentle rocking.*
 
 1. Dissect the ovaries in PBS.
-2. Fix in 4% PFA overnight at 4 °C.
+2. Fix in fixative buffer overnight at 4 °C.
 3. Wash three times in washing buffer, 30 min each, at room temperature.
 4. Block in blocking buffer overnight at 37 °C.
 5. Incubate with primary antibodies in dilution buffer for 2 days at 37 °C.
 6. Wash in washing buffer overnight at 37 °C.
 7. Incubate with secondary antibodies in dilution buffer for 2 days at 37 °C.
 8. Wash in washing buffer overnight at 37 °C, then for 1 more day at room temperature with DAPI (1 µg/mL).
-9. Clear in clearing buffer for 2 days at room temperature.
+9. Clear at room temperature through a graded series of clearing buffer diluted in PBS containing 5% 1-thioglycerol: 10%, 30% and 50%, 1 h each; then 100% clearing buffer for 2 days.
 10. Mount in clearing buffer in a glass-bottom dish and image.
 
 ## Notes
 
 - Histodenz dissolves slowly; prepare the clearing buffer in advance (e.g., overnight with rotation).
 - Incubation times may need to be adjusted for ovary size and age; larger (adult) ovaries may need longer incubations.
-- Cleared samples can be stored in clearing buffer at 4 °C in the dark until imaging, or at −20 °C for long-term preservation.
+- Cleared samples can be stored in clearing buffer at 4 °C in the dark until imaging, or at −20 °C for long-term storage.
+- Antibodies tested with this protocol are listed separately.
 
 ## Reference
 

@@ -3,7 +3,7 @@
   page: /protocols/whole-ovary-staining/
   pdf: /assets/pdf/protocols/whole-ovary-staining.pdf
 
-- title: Oocytes Immunostaining
+- title: Oocyte Immunostaining
   description: Immunostaining of mouse oocytes (preserving microtubules)
   page: /protocols/oocytes-staining/
   pdf: /assets/pdf/protocols/oocytes-staining.pdf
@@ -13,7 +13,7 @@
   page: /protocols/he-staining/
   pdf: /assets/pdf/protocols/he-staining.pdf
 
-- title: Immunofluorescence Staining of Cryosections
+- title: Cryosection Immunostaining
   description: Immunofluorescence on frozen tissue sections, with antigen retrieval
   page: /protocols/cryosection-staining/
   pdf: /assets/pdf/protocols/cryosection-staining.pdf

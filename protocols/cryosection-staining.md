@@ -34,7 +34,7 @@ description: Immunofluorescence on frozen tissue sections, with antigen retrieva
 | Dilution buffer | 0.1% Triton X-100 and 1% BSA in PBS |
 | Washing buffer | 0.1% Triton X-100 in PBS |
 
-## Stock Solutions
+## Stock Solution
 
 **Antigen retrieval solution (1 L)** · *store at room temperature*  
 Dissolve 2.94 g trisodium citrate dihydrate (MW 294.1 g/mol) in about 900 mL of Milli-Q water and adjust the pH to 6.0 with 1 N HCl. Add 0.5 mL Tween 20 and mix well, then bring to 1 L with Milli-Q water.

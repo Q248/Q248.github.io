@@ -612,3 +612,21 @@ a[id^="cite"]:target {
   border-radius: 3px;
   padding: 0 3px;
 }
+/* Back link above post / project / protocol titles */
+.qy-back {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  color: var(--global-text-color-light);
+  text-decoration: none;
+}
+.qy-back:hover {
+  color: var(--global-theme-color);
+}
+/* Publication titles that open the abstract */
+.publications .title.qy-clickable {
+  cursor: pointer;
+}
+.publications .title.qy-clickable:hover {
+  color: var(--global-theme-color);
+}

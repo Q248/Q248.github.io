@@ -6,7 +6,7 @@ description: The organization and functions of actin in mouse oocytes
 tags: [actin, oocyte]
 categories: [research]
 ---
-<figure class="fig-right">
+<figure class="fig-right fig-small">
   <img src="/assets/img/2026/oocyte_actin.jpg" alt="Electron microscopy image of a mouse oocyte surface showing microvilli">
   <figcaption>An electron microscopy image of a mouse oocyte, showing the microvilli.</figcaption>
 </figure>
@@ -19,7 +19,7 @@ In <em>Drosophila</em>, the actin holding the nucleus of nurse cells seems to be
 
 Many questions remain.
 
-<div style="margin-top: 3rem; padding-top: 1rem; border-top: 1px solid rgba(0,0,0,0.12); font-size: 0.85em; color: #6f665d;">
+<div style="clear: both; margin-top: 3rem; padding-top: 1rem; border-top: 1px solid rgba(0,0,0,0.12); font-size: 0.85em; color: #6f665d;">
 <p style="font-size: 1.18em; color: #2e2a26;"><strong>References</strong></p>
 <ol style="padding-left: 1.4em; margin: 0;">
 <li id="ref1" style="margin-bottom: 0.6em;">Yin Q, Spradling AC. The mouse oocyte Balbiani body expands in growing follicles and influences nuclear position. <em>bioRxiv</em> [Preprint]. 2026 Nov 24:2026.09.02.748954. doi: <a href="https://doi.org/10.64898/2026.09.02.748954">10.64898/2026.09.02.748954</a>. <a href="#cite1">↩</a></li>

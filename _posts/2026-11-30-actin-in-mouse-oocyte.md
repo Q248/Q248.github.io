@@ -6,6 +6,10 @@ description: The organization and functions of actin in mouse oocytes
 tags: [actin, oocyte]
 categories: [research]
 ---
+<figure class="fig-right">
+  <img src="/assets/img/2026/oocyte_actin.jpg" alt="Electron microscopy image of a mouse oocyte surface showing microvilli">
+  <figcaption>An electron microscopy image of a mouse oocyte, showing the microvilli.</figcaption>
+</figure>
 
 The actin in the mouse oocyte cortex is much more abundant than that in the cytoplasm (<a id="cite1" href="#ref1">1</a>). How does this actin form microvilli, both in oocytes surrounded by granulosa cells (<a id="cite2" href="#ref2">2</a>) and in oocytes without them (<a id="cite3" href="#ref3">3</a>)?
 

@@ -630,3 +630,12 @@ a[id^="cite"]:target {
 .publications .title.qy-clickable:hover {
   color: var(--global-theme-color);
 }
+/* CV sidebar: no scroll bar (the list is short enough to show in full) */
+#toc-sidebar {
+  max-height: none !important;
+  overflow: visible !important;
+  scrollbar-width: none;
+}
+#toc-sidebar::-webkit-scrollbar {
+  display: none;
+}

@@ -138,7 +138,7 @@ bing_site_verification: # out your bing-site-verification ID (Bing Webmaster)
 # -----------------------------------------------------------------------------
 
 blog_name: Notes
-blog_description: Updates, research notes and thoughts on oocyte biology
+blog_description: Updates, research notes and thoughts on developmental biology
 permalink: /blog/:year/:title/
 lsi: false # produce an index for related posts
 

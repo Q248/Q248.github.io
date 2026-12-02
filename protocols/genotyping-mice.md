@@ -53,7 +53,7 @@ Dissolve 242 g Tris base in about 700 mL of Milli-Q water, add 57.1 mL glacial a
 4. Add 1 µL of lysate to a 20 µL PCR reaction (EmeraldAmp MAX PCR Master Mix with primers), and run: 95 °C for 4 min; 34 cycles of 95 °C for 30 s, 60 °C for 30 s and 72 °C for 30 s; 72 °C for 5 min; hold at 12 °C.
 5. Run the PCR products on a 1% agarose gel in 1× TAE alongside the DNA ladder, and image the gel.
 
-## Notes
+## Note
 
 - Agarose gels can be stored sealed at room temperature for several weeks.
 

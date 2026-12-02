@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Genotyping of mice by PCR
-permalink: /protocols/genotyping/
+permalink: /protocols/genotyping-mice/
 description: Tail-tip lysis and PCR genotyping of mice.
 ---
 

@@ -57,6 +57,6 @@ Dissolve 242 g Tris base in about 700 mL of Milli-Q water, add 57.1 mL glacial a
 
 - Agarose gels can be stored sealed at room temperature for several weeks.
 
-<p class="qy-proto-download"><a href="/assets/pdf/protocols/genotyping-of-mice.pdf" download><i class="fa-solid fa-file-pdf"></i> Download PDF</a></p>
+<p class="qy-proto-download"><a href="/assets/pdf/protocols/genotyping-mice.pdf" download><i class="fa-solid fa-file-pdf"></i> Download PDF</a></p>
 
 </div>

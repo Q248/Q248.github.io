@@ -22,3 +22,8 @@
   description: Tail-tip lysis and PCR genotyping of mice
   page: /protocols/genotyping-mice/
   pdf: /assets/pdf/protocols/genotyping-mice.pdf
+
+- title: Culture of Mouse Ovarian Follicles
+  description: In vitro culture of secondary follicles to the antral stage
+  page: /protocols/follicle-culture/
+  pdf: /assets/pdf/protocols/follicle-culture.pdf

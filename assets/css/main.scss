@@ -653,7 +653,7 @@ a[id^="cite"]:target {
   overflow-wrap: break-word;
 }
 /* catalog numbers and RRIDs stay on one line */
-.qy-antibodies td:nth-child(5),
+.qy-antibodies table:nth-of-type(1) td:nth-child(5),
 .qy-antibodies td:last-child {
   white-space: nowrap;
 }

@@ -1,13 +1,13 @@
 ---
 layout: post
-title: Cytoplasmic lattices in oocytes
+title: Cytoplasmic lattices in mammalian oocytes
 date: 2026-12-04 10:00:00-0500
 description: Open questions about the development, composition and evolution of oocyte cytoplasmic lattices
 tags: [cytoplasmic lattices, oocyte]
 categories: [research]
 ---
 <figure class="fig-right fig-small">
-  <img src="/assets/img/2026/5_cytoplasmic_lattices.jpg" alt="Electron microscopy image of cytoplasmic lattices in a mouse oocyte">
+  <img src="/assets/img/2026/5_cytoplasmic_lattices.jpeg" alt="Electron microscopy image of cytoplasmic lattices in a mouse oocyte">
   <figcaption>An electron microscopy image of cytoplasmic lattices in a mouse oocyte.</figcaption>
 </figure>
 

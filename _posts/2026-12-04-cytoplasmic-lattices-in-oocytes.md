@@ -8,7 +8,7 @@ categories: [research]
 ---
 <figure class="fig-right fig-small">
   <img src="/assets/img/2026/5_cytoplasmic_lattices.jpg" alt="Electron microscopy image of cytoplasmic lattices in a mouse oocyte">
-  <figcaption>An electron microscopy image of cytoplasmic lattices in a mouse oocyte. Scale bar, 500 nm.</figcaption>
+  <figcaption>An electron microscopy image of cytoplasmic lattices in a mouse oocyte.</figcaption>
 </figure>
 
 Cytoplasmic lattices (CPLs) have been a focus of research on cellular structure (<a id="cite1" href="#ref1">1</a>, <a id="cite2" href="#ref2">2</a>, <a id="cite3" href="#ref3">3</a>, <a id="cite4" href="#ref4">4</a>, <a id="cite5" href="#ref5">5</a>, and more) since the publication of the seminal paper from Melina Schuh's lab (<a id="cite6" href="#ref6">6</a>). However, their development is still not understood. When do CPLs form, given that PADI6 is expressed quite early (<a id="cite7" href="#ref7">7</a>)? And what form do they take in humans? No CPL-like structure has been seen in human oocytes by electron microscopy (<a id="cite8" href="#ref8">8</a>), but protein staining does show some similar structures (<a href="#ref6">6</a>).

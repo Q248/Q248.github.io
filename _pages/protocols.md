@@ -19,3 +19,15 @@ nav_order: 3.5
 </li>
 {%- endfor -%}
 </ul>
+
+## Antibodies
+
+<ul class="qy-protocols">
+<li>
+<div class="qy-protocol-text">
+<a class="qy-protocol-title" href="{{ '/protocols/antibodies/' | relative_url }}" target="_blank" rel="noopener">Antibodies tested in our lab</a>
+<div class="qy-protocol-desc">Primary and secondary antibodies, with supplier and tested dilutions</div>
+</div>
+<a class="qy-protocol-pdf" href="{{ '/assets/xlsx/antibodies.xlsx' | relative_url }}" download title="Download Excel"><i class="fa-solid fa-file-excel"></i></a>
+</li>
+</ul>

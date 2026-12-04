@@ -639,3 +639,12 @@ a[id^="cite"]:target {
 #toc-sidebar::-webkit-scrollbar {
   display: none;
 }
+/* Antibodies page: smaller text, tables scroll sideways on small screens */
+.qy-antibodies table {
+  display: block;
+  overflow-x: auto;
+  font-size: 0.82rem;
+}
+.qy-antibodies td {
+  white-space: normal;
+}

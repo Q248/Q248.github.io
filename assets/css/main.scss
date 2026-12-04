@@ -639,12 +639,50 @@ a[id^="cite"]:target {
 #toc-sidebar::-webkit-scrollbar {
   display: none;
 }
-/* Antibodies page: smaller text, tables scroll sideways on small screens */
+/* ---------- Antibodies page: fit both tables on the screen ---------- */
 .qy-antibodies table {
-  display: block;
-  overflow-x: auto;
-  font-size: 0.82rem;
+  width: 100%;
+  table-layout: fixed;
+  font-size: 0.8rem;
+  line-height: 1.35;
 }
+.qy-antibodies th,
 .qy-antibodies td {
-  white-space: normal;
+  padding: 0.4rem 0.45rem !important;
+  vertical-align: top;
+  overflow-wrap: break-word;
+}
+/* catalog numbers and RRIDs stay on one line */
+.qy-antibodies td:nth-child(5),
+.qy-antibodies td:last-child {
+  white-space: nowrap;
+}
+.qy-ab-note {
+  font-size: 0.92em;
+  color: var(--global-text-color-light);
+}
+/* Primary table: column widths (8 columns) */
+.qy-antibodies table:nth-of-type(1) th:nth-child(1) { width: 12%; } /* Target */
+.qy-antibodies table:nth-of-type(1) th:nth-child(2) { width: 15%; } /* Localization */
+.qy-antibodies table:nth-of-type(1) th:nth-child(3) { width: 7%; }  /* Host */
+.qy-antibodies table:nth-of-type(1) th:nth-child(4) { width: 13%; } /* Vendor */
+.qy-antibodies table:nth-of-type(1) th:nth-child(5) { width: 11%; } /* Catalog */
+.qy-antibodies table:nth-of-type(1) th:nth-child(6) { width: 13%; } /* Supplier */
+.qy-antibodies table:nth-of-type(1) th:nth-child(7) { width: 17%; } /* Ours */
+.qy-antibodies table:nth-of-type(1) th:nth-child(8) { width: 12%; } /* RRID */
+/* Secondary table: column widths (6 columns) */
+.qy-antibodies table:nth-of-type(2) th:nth-child(1) { width: 38%; }
+.qy-antibodies table:nth-of-type(2) th:nth-child(2) { width: 15%; }
+.qy-antibodies table:nth-of-type(2) th:nth-child(3) { width: 11%; }
+.qy-antibodies table:nth-of-type(2) th:nth-child(4) { width: 10%; }
+.qy-antibodies table:nth-of-type(2) th:nth-child(5) { width: 14%; }
+.qy-antibodies table:nth-of-type(2) th:nth-child(6) { width: 12%; }
+.qy-antibodies table:nth-of-type(2) td:nth-child(3) { white-space: nowrap; }
+/* phones: allow sideways scrolling instead of squeezing */
+@media (max-width: 700px) {
+  .qy-antibodies table {
+    display: block;
+    overflow-x: auto;
+    table-layout: auto;
+  }
 }
